@@ -1,0 +1,17 @@
+Monster Rescue - audio credits
+
+Interface Sounds (1.0) and Music Jingles by Kenney (www.kenney.nl)
+License: Creative Commons Zero (CC0) - http://creativecommons.org/publicdomain/zero/1.0/
+Credit is not required; given here as thanks.
+Downloaded from https://kenney.nl/assets/interface-sounds and https://kenney.nl/assets/music-jingles on 2026-12-16.
+
+Music (all CC0, from OpenGameArt.org, downloaded 2026-12-16):
+- "Party and Gameover loop" by gilzoide - https://opengameart.org/content/party-and-gameover-loop
+    happy_theme.ogg -> Resources/Audio/Music/party_theme.ogg
+    sad_theme.ogg   -> Resources/Audio/Music/game_over_theme.ogg
+- "Shine Blitz" by zesona - https://opengameart.org/content/shine-blitz
+    shineblitz.ogg  -> Resources/Audio/Music/rounds_theme.ogg
+
+Sound effects used by the game live in Assets/Resources/Audio/Sfx, renamed by what they do.
+The original Kenney file for each one is listed in Docs/SoundChecklist.md.
+The full Kenney packs stay in Assets/Audio (not loaded by the game, so they don't go into the build).

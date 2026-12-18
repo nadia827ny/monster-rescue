@@ -1,0 +1,363 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d314e34746f741b4f80720f11479c989, type: 3}
+  m_Name: MonsterArtIndex
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterRescue.Core.MonsterArtIndex
+  Entries:
+  - Key: blue_arm_grab
+    Texture: {fileID: 2800000, guid: ebf204e9be51168499df2efa7d7052fb, type: 3}
+  - Key: blue_arm_open
+    Texture: {fileID: 2800000, guid: 1fc23c2347960374dafc1ea1905ffccf, type: 3}
+  - Key: blue_arm_point
+    Texture: {fileID: 2800000, guid: ace52a27d17d9ff46bea8133038f0e0a, type: 3}
+  - Key: ghost_arm_grab
+    Texture: {fileID: 2800000, guid: b7f30dfb53e7c34479ac728549e977fb, type: 3}
+  - Key: ghost_arm_open
+    Texture: {fileID: 2800000, guid: 6139f74efbf0c584dae980913811a748, type: 3}
+  - Key: ghost_arm_point
+    Texture: {fileID: 2800000, guid: 358c5d253c6ed544a9ee3371878f02bd, type: 3}
+  - Key: green_arm_grab
+    Texture: {fileID: 2800000, guid: 0f7c0a0416d911b43b96418fd442124c, type: 3}
+  - Key: green_arm_open
+    Texture: {fileID: 2800000, guid: 7ae89dc453fa8424c9d95f36b17cbefe, type: 3}
+  - Key: green_arm_point
+    Texture: {fileID: 2800000, guid: 2b83c59b062986e469f400573c44e7cb, type: 3}
+  - Key: orange_arm_grab
+    Texture: {fileID: 2800000, guid: efd43139407ab484f86bad0bf946e547, type: 3}
+  - Key: orange_arm_open
+    Texture: {fileID: 2800000, guid: 4b6369dada24f624798a14073f256135, type: 3}
+  - Key: orange_arm_point
+    Texture: {fileID: 2800000, guid: 9ceb966e50dd4d94e8b0fa7f7cfb7297, type: 3}
+  - Key: pink_arm_grab
+    Texture: {fileID: 2800000, guid: ade768713a413ef4e9dc18e5dda3c385, type: 3}
+  - Key: pink_arm_open
+    Texture: {fileID: 2800000, guid: dbd5016d2383c2243a91955bff277df2, type: 3}
+  - Key: pink_arm_point
+    Texture: {fileID: 2800000, guid: 6f9a1b6efe1085e4990df4151e4d16dc, type: 3}
+  - Key: purple_arm_grab
+    Texture: {fileID: 2800000, guid: 4c39159c85ae4e542a37d0cb74671ece, type: 3}
+  - Key: purple_arm_open
+    Texture: {fileID: 2800000, guid: 24cc120fbee641844b699c6d79074356, type: 3}
+  - Key: purple_arm_point
+    Texture: {fileID: 2800000, guid: 4623c5a844f466841887e3b3d0bcc606, type: 3}
+  - Key: red_arm_grab
+    Texture: {fileID: 2800000, guid: 70d870d9bbd83dc47bc7422ec92e4f53, type: 3}
+  - Key: red_arm_open
+    Texture: {fileID: 2800000, guid: 6de73f8e14d5b9943a1d0998d6b6f0bd, type: 3}
+  - Key: red_arm_point
+    Texture: {fileID: 2800000, guid: 60195691aa0144a49801c23f6b8f2403, type: 3}
+  - Key: blue_asleep
+    Texture: {fileID: 2800000, guid: aaa7b528a76d40e4c970917516ffc186, type: 3}
+  - Key: blue_idle
+    Texture: {fileID: 2800000, guid: 99774cfc9f6b6494c9560d1b4a63cdc5, type: 3}
+  - Key: blue_panic
+    Texture: {fileID: 2800000, guid: 9e7aee559874b4f48840d26a38c95721, type: 3}
+  - Key: blue_party
+    Texture: {fileID: 2800000, guid: 5347b35155f0a7149a77d2a7819aa2f8, type: 3}
+  - Key: blue_saved_hop
+    Texture: {fileID: 2800000, guid: d1e0e798e152b044888ab0934ee9921c, type: 3}
+  - Key: blue_static
+    Texture: {fileID: 2800000, guid: 43b8ba525f3440f42b74ae1c6e1beaed, type: 3}
+  - Key: blue_static_asleep
+    Texture: {fileID: 2800000, guid: 9a7adbbd2e4c1ff418f3b88ac5aebe68, type: 3}
+  - Key: blue_static_trouble
+    Texture: {fileID: 2800000, guid: 052347fa5b7052d45978b905ab849778, type: 3}
+  - Key: blue_trouble
+    Texture: {fileID: 2800000, guid: df8a16305b880f642afc51edde50b3d4, type: 3}
+  - Key: ghost_asleep
+    Texture: {fileID: 2800000, guid: aa3129777bca4e041a65f334e01acbf2, type: 3}
+  - Key: ghost_idle
+    Texture: {fileID: 2800000, guid: 13cab549a3a87ae48ac6b3cb0a98b254, type: 3}
+  - Key: ghost_panic
+    Texture: {fileID: 2800000, guid: cb8eba9492580aa4897b522d54a0935a, type: 3}
+  - Key: ghost_party
+    Texture: {fileID: 2800000, guid: 4f3f26c478157ef4d94abebd01587d97, type: 3}
+  - Key: ghost_saved_hop
+    Texture: {fileID: 2800000, guid: ef16c324434558242bc83937392c4c38, type: 3}
+  - Key: ghost_static
+    Texture: {fileID: 2800000, guid: 1e0c64885232e844ba375c51d10424cc, type: 3}
+  - Key: ghost_static_asleep
+    Texture: {fileID: 2800000, guid: f8051936421b7a149b75101882fbd62c, type: 3}
+  - Key: ghost_static_trouble
+    Texture: {fileID: 2800000, guid: 2fd9c9d4f026954429c5fdc03aebb3fb, type: 3}
+  - Key: ghost_trouble
+    Texture: {fileID: 2800000, guid: cd50f5865026134478fb13d0834877be, type: 3}
+  - Key: green_asleep
+    Texture: {fileID: 2800000, guid: 501eb265f237faf43acdc9c69bdb8562, type: 3}
+  - Key: green_idle
+    Texture: {fileID: 2800000, guid: aa0fe715eab170940b4250ced9d9d54a, type: 3}
+  - Key: green_panic
+    Texture: {fileID: 2800000, guid: bed5f16c69f72e14282eadcbc67f1dbf, type: 3}
+  - Key: green_party
+    Texture: {fileID: 2800000, guid: aaa149460eeba9b4fa85eedbebcaa76d, type: 3}
+  - Key: green_saved_hop
+    Texture: {fileID: 2800000, guid: 2fb8183e6dcabe44e9f79ec08b191373, type: 3}
+  - Key: green_static
+    Texture: {fileID: 2800000, guid: 7deeb93d5f468e8409f9fcf40a69aa0b, type: 3}
+  - Key: green_static_asleep
+    Texture: {fileID: 2800000, guid: 38ebda97b0f30ad49b1ea8cc07d819b4, type: 3}
+  - Key: green_static_trouble
+    Texture: {fileID: 2800000, guid: b3cd120e65710f54f80b45b85ca0be18, type: 3}
+  - Key: green_trouble
+    Texture: {fileID: 2800000, guid: bbc15d952e6637c408fa1f794d87f02a, type: 3}
+  - Key: blue_lying_back
+    Texture: {fileID: 2800000, guid: 60436a300da850143bcb7c07c00ae809, type: 3}
+  - Key: blue_lying_back_untinted
+    Texture: {fileID: 2800000, guid: 0e2caf91eaad67a40b8bf7464e2c93b3, type: 3}
+  - Key: blue_lying_recovery
+    Texture: {fileID: 2800000, guid: 52d6ce73dc5b23a4db2faca4b8f46ee1, type: 3}
+  - Key: blue_lying_recovery_untinted
+    Texture: {fileID: 2800000, guid: 0f266ca94990a734fbe1c07ca634b4c2, type: 3}
+  - Key: blue_lying_side
+    Texture: {fileID: 2800000, guid: 8d5cebf820a93634bb0ad029a1384f01, type: 3}
+  - Key: blue_lying_side_untinted
+    Texture: {fileID: 2800000, guid: cc5dcea02eac35a47aebc2b72324f561, type: 3}
+  - Key: ghost_lying_back
+    Texture: {fileID: 2800000, guid: d4bc1e9c6ef56764fa9e1f07fccd4812, type: 3}
+  - Key: ghost_lying_back_untinted
+    Texture: {fileID: 2800000, guid: 2054e59a7c68aac41be0142e93fb84df, type: 3}
+  - Key: ghost_lying_recovery
+    Texture: {fileID: 2800000, guid: 4b9d2d61b4423984f8fe758b07ddb0f2, type: 3}
+  - Key: ghost_lying_recovery_untinted
+    Texture: {fileID: 2800000, guid: 164f6a17cba1d4942a42f71a8568575f, type: 3}
+  - Key: ghost_lying_side
+    Texture: {fileID: 2800000, guid: b22249585fc2d454d85724f486fc91c6, type: 3}
+  - Key: ghost_lying_side_untinted
+    Texture: {fileID: 2800000, guid: 111beed5e3f7e0d4eae0f27853657096, type: 3}
+  - Key: green_lying_back
+    Texture: {fileID: 2800000, guid: c360c0230ef7d8f4bad536ed8d4e687f, type: 3}
+  - Key: green_lying_back_untinted
+    Texture: {fileID: 2800000, guid: 403eb03752a340f4588351887bbbbd3a, type: 3}
+  - Key: green_lying_recovery
+    Texture: {fileID: 2800000, guid: 25aa7f7540421ac4880468b1fc6e97fb, type: 3}
+  - Key: green_lying_recovery_untinted
+    Texture: {fileID: 2800000, guid: 0315ba73343a9bd4d8d93920bc7bc771, type: 3}
+  - Key: green_lying_side
+    Texture: {fileID: 2800000, guid: b1e9a26e5c8d162449cf712e58d0f4de, type: 3}
+  - Key: green_lying_side_untinted
+    Texture: {fileID: 2800000, guid: 3fb64086019fc9944aeb89474dff1674, type: 3}
+  - Key: orange_lying_back
+    Texture: {fileID: 2800000, guid: 62ac1137042c9474caf09f55657389c4, type: 3}
+  - Key: orange_lying_back_untinted
+    Texture: {fileID: 2800000, guid: fae5f86a4bafc654f99a886cde7a18b6, type: 3}
+  - Key: orange_lying_recovery
+    Texture: {fileID: 2800000, guid: 0457e1e8a83901344b9fc083694e91b7, type: 3}
+  - Key: orange_lying_recovery_untinted
+    Texture: {fileID: 2800000, guid: 5a6ab9299be981049a0079e80d87f0e4, type: 3}
+  - Key: orange_lying_side
+    Texture: {fileID: 2800000, guid: adc366a312251ea47a6bc8fae892eb1b, type: 3}
+  - Key: orange_lying_side_untinted
+    Texture: {fileID: 2800000, guid: 77c7e0fb0b375e546ad9631901140c53, type: 3}
+  - Key: pink_lying_back
+    Texture: {fileID: 2800000, guid: a9e6a775cfe4f9046997dbecf79eabf5, type: 3}
+  - Key: pink_lying_back_untinted
+    Texture: {fileID: 2800000, guid: 998b86127c3faad4c97b32b8ece9de62, type: 3}
+  - Key: pink_lying_recovery
+    Texture: {fileID: 2800000, guid: 2c3075b388302904e9660bd246deacfe, type: 3}
+  - Key: pink_lying_recovery_untinted
+    Texture: {fileID: 2800000, guid: 34fe0c552aced7649af3a9fe9068f647, type: 3}
+  - Key: pink_lying_side
+    Texture: {fileID: 2800000, guid: df60d66536310af4ba1dbb1fc79039de, type: 3}
+  - Key: pink_lying_side_untinted
+    Texture: {fileID: 2800000, guid: da42be3b8c10a9f42ad3150f12b93491, type: 3}
+  - Key: purple_lying_back
+    Texture: {fileID: 2800000, guid: 326fd19c4444f2945aa4585fd08bdfa4, type: 3}
+  - Key: purple_lying_back_untinted
+    Texture: {fileID: 2800000, guid: b4eccc097f153d3419ed52e7992bfa38, type: 3}
+  - Key: purple_lying_recovery
+    Texture: {fileID: 2800000, guid: b56c17498270c0a4cba26931bbbf6ef0, type: 3}
+  - Key: purple_lying_recovery_untinted
+    Texture: {fileID: 2800000, guid: 747a8b661ad499b4a974397f941e4328, type: 3}
+  - Key: purple_lying_side
+    Texture: {fileID: 2800000, guid: 0b23e41c547e1564aada0579d28c39f9, type: 3}
+  - Key: purple_lying_side_untinted
+    Texture: {fileID: 2800000, guid: 30cb124be3db2d44fa6dca99349079e3, type: 3}
+  - Key: red_lying_back
+    Texture: {fileID: 2800000, guid: ab6bda2b0f8cb1a43a728b2d40f4003d, type: 3}
+  - Key: red_lying_back_untinted
+    Texture: {fileID: 2800000, guid: c3ccfc99916eef74587d9b1adf421cbb, type: 3}
+  - Key: red_lying_recovery
+    Texture: {fileID: 2800000, guid: fb827e117ad2f6d4f8b6db0838ecb9d9, type: 3}
+  - Key: red_lying_recovery_untinted
+    Texture: {fileID: 2800000, guid: 678b3161ba81a4f42b6d7b1aac983f6f, type: 3}
+  - Key: red_lying_side
+    Texture: {fileID: 2800000, guid: db4a424d999d0984e91daf1c29538e1c, type: 3}
+  - Key: red_lying_side_untinted
+    Texture: {fileID: 2800000, guid: 3fcaefc1cd96d6842ad22d7011b2a071, type: 3}
+  - Key: blue_closeup_awake
+    Texture: {fileID: 2800000, guid: eb81c479d6eae534a909ee745f06649d, type: 3}
+  - Key: blue_closeup_trouble
+    Texture: {fileID: 2800000, guid: d57dd59d039783349afc49f13ce6129d, type: 3}
+  - Key: ghost_closeup_awake
+    Texture: {fileID: 2800000, guid: 1b179a6f76a0a9f498836443767db9a7, type: 3}
+  - Key: ghost_closeup_trouble
+    Texture: {fileID: 2800000, guid: f310f1d0aa68aea4d82bda326a2883e2, type: 3}
+  - Key: green_closeup_awake
+    Texture: {fileID: 2800000, guid: 9a5555e17b98f7c40a27422a779abe5b, type: 3}
+  - Key: green_closeup_trouble
+    Texture: {fileID: 2800000, guid: 1f1aa63041581a841a301b1d00cdb394, type: 3}
+  - Key: orange_closeup_awake
+    Texture: {fileID: 2800000, guid: 2d19fa24f7a31294eb8465242c35c0ab, type: 3}
+  - Key: orange_closeup_trouble
+    Texture: {fileID: 2800000, guid: 8fa9be45f56cb634cbb2c99accbecd53, type: 3}
+  - Key: pink_closeup_awake
+    Texture: {fileID: 2800000, guid: c721cb29f39d21a4d98172dc9501d1a9, type: 3}
+  - Key: pink_closeup_trouble
+    Texture: {fileID: 2800000, guid: f8641baf0aad91f468f690583cccf204, type: 3}
+  - Key: purple_closeup_awake
+    Texture: {fileID: 2800000, guid: bcacaaca58f33c049b9349f1de642be3, type: 3}
+  - Key: purple_closeup_trouble
+    Texture: {fileID: 2800000, guid: 76916ec121eff8f43b5123e767e47649, type: 3}
+  - Key: red_closeup_awake
+    Texture: {fileID: 2800000, guid: e7c8e2e67b9acfb4c80cec2f39c044c9, type: 3}
+  - Key: red_closeup_trouble
+    Texture: {fileID: 2800000, guid: 5289dbe5758c6fe48a3fc7bb4013aa89, type: 3}
+  - Key: blue_narcan_awake
+    Texture: {fileID: 2800000, guid: 92d54da653a89164f8528ad97a3bde4a, type: 3}
+  - Key: blue_narcan_trouble
+    Texture: {fileID: 2800000, guid: a13bb870f89c6604b9d347bc6086ed2a, type: 3}
+  - Key: ghost_narcan_awake
+    Texture: {fileID: 2800000, guid: a4d8922b1820e264fadef13a9aa648da, type: 3}
+  - Key: ghost_narcan_trouble
+    Texture: {fileID: 2800000, guid: 546065d6382b4de48ba02c5f3bbbb57f, type: 3}
+  - Key: green_narcan_awake
+    Texture: {fileID: 2800000, guid: 849e64f2eafde8347bdd97bd21bb9667, type: 3}
+  - Key: green_narcan_trouble
+    Texture: {fileID: 2800000, guid: bed93971967a17c49bcc3f765c776634, type: 3}
+  - Key: orange_narcan_awake
+    Texture: {fileID: 2800000, guid: c671653986f6bb24d9cde2f53c15b852, type: 3}
+  - Key: orange_narcan_trouble
+    Texture: {fileID: 2800000, guid: 59f705d38487d5449bbb6a916813d775, type: 3}
+  - Key: pink_narcan_awake
+    Texture: {fileID: 2800000, guid: ba962d303cb01c94f9dcdc03a7d2880c, type: 3}
+  - Key: pink_narcan_trouble
+    Texture: {fileID: 2800000, guid: f340b6f291f66a54087213f9ef606765, type: 3}
+  - Key: purple_narcan_awake
+    Texture: {fileID: 2800000, guid: 5f66c32dfea341f49a2fa09ad7296f45, type: 3}
+  - Key: purple_narcan_trouble
+    Texture: {fileID: 2800000, guid: 8b72bb18707a3154db00e7200696c9fc, type: 3}
+  - Key: red_narcan_awake
+    Texture: {fileID: 2800000, guid: c173a1e6d974b064ba04830e38851581, type: 3}
+  - Key: red_narcan_trouble
+    Texture: {fileID: 2800000, guid: 5264fe2275c6d97439718935eff2b12a, type: 3}
+  - Key: orange_asleep
+    Texture: {fileID: 2800000, guid: 5bfd6967831b1b44eb6bd58b72d9f4e2, type: 3}
+  - Key: orange_idle
+    Texture: {fileID: 2800000, guid: 927a75346e6837b4da7d5f4ed6c5b2a5, type: 3}
+  - Key: orange_panic
+    Texture: {fileID: 2800000, guid: 06a6eb659fd4bd24595dedddbfa2173e, type: 3}
+  - Key: orange_party
+    Texture: {fileID: 2800000, guid: 3eb2723df28ed34479aa90dd5a3dfa05, type: 3}
+  - Key: orange_saved_hop
+    Texture: {fileID: 2800000, guid: 68a217f3388df264e95f75cb7cf44716, type: 3}
+  - Key: orange_static
+    Texture: {fileID: 2800000, guid: 8e93ba1111632c140aa985b0e9195f0c, type: 3}
+  - Key: orange_static_asleep
+    Texture: {fileID: 2800000, guid: 50b1fad44a6134c4ea622c8db0ad2713, type: 3}
+  - Key: orange_static_trouble
+    Texture: {fileID: 2800000, guid: 9f83b8be4c553614bb627a9c80d9c86e, type: 3}
+  - Key: orange_trouble
+    Texture: {fileID: 2800000, guid: b3db5b20a4578d446a2e9db5dce24487, type: 3}
+  - Key: pink_asleep
+    Texture: {fileID: 2800000, guid: 0ca4831993d03e34bb4853330b9e0a53, type: 3}
+  - Key: pink_idle
+    Texture: {fileID: 2800000, guid: f54b8213f6be48a4883c5b2071d62cae, type: 3}
+  - Key: pink_panic
+    Texture: {fileID: 2800000, guid: e082ec59ab3789449852f0ace7c10809, type: 3}
+  - Key: pink_party
+    Texture: {fileID: 2800000, guid: c5886a159d1450046ab39ace2f123d54, type: 3}
+  - Key: pink_saved_hop
+    Texture: {fileID: 2800000, guid: 5699445d1e85d7841a63bb658e450280, type: 3}
+  - Key: pink_static
+    Texture: {fileID: 2800000, guid: 3511f2701d523ba4b9bfaf9ff961c9d1, type: 3}
+  - Key: pink_static_asleep
+    Texture: {fileID: 2800000, guid: 25b6838c90acc88498c99851fe5ab50c, type: 3}
+  - Key: pink_static_trouble
+    Texture: {fileID: 2800000, guid: 623664d8b22c149458048caf8da7cf8d, type: 3}
+  - Key: pink_trouble
+    Texture: {fileID: 2800000, guid: 641bf3a9a34318f4b88a873ed1fa97d9, type: 3}
+  - Key: couch
+    Texture: {fileID: 2800000, guid: 61f41afd122c22e4c8673de12663f390, type: 3}
+  - Key: cup_drink
+    Texture: {fileID: 2800000, guid: e09935414a54a0341bb5ccbc8bc47b0a, type: 3}
+  - Key: cup_mug
+    Texture: {fileID: 2800000, guid: bc2ec0db8057cee4ba5840d08fe06076, type: 3}
+  - Key: cup_party
+    Texture: {fileID: 2800000, guid: 2de5a9bb250693c48a5006cc078b1bd8, type: 3}
+  - Key: naloxone_spray_idle
+    Texture: {fileID: 2800000, guid: fd1b488369839cc4aac7544cf9190edf, type: 3}
+  - Key: naloxone_spray_pressed
+    Texture: {fileID: 2800000, guid: 98572d3f69bacb743b1b9a7a535793e4, type: 3}
+  - Key: naloxone_spray_spraying
+    Texture: {fileID: 2800000, guid: 3832da3d87481384e994574a1db4295f, type: 3}
+  - Key: phone
+    Texture: {fileID: 2800000, guid: 085477a530834a6499962be12f60fa9c, type: 3}
+  - Key: phone_keypad
+    Texture: {fileID: 2800000, guid: c4518d4b49fd80b4eaa4309e28c6f009, type: 3}
+  - Key: phone_keypad_9
+    Texture: {fileID: 2800000, guid: 19cebf5cf6c0f944eb2112c1d3804689, type: 3}
+  - Key: phone_keypad_91
+    Texture: {fileID: 2800000, guid: 488cf8e1022ea894892c68c34921b4f7, type: 3}
+  - Key: phone_keypad_911
+    Texture: {fileID: 2800000, guid: da1a2e1d412be2342b1d23c1c3659ff3, type: 3}
+  - Key: pill_blue
+    Texture: {fileID: 2800000, guid: d34bc915aee0ea64397719c788bccc17, type: 3}
+  - Key: pill_bottle
+    Texture: {fileID: 2800000, guid: 17c52996dc4c7014496034b30d2c2dc6, type: 3}
+  - Key: pill_capsule
+    Texture: {fileID: 2800000, guid: b9bc8229682768d4dae7e9bf720092be, type: 3}
+  - Key: pill_pink
+    Texture: {fileID: 2800000, guid: e71f9f26bde80284ab027a79e0282c9f, type: 3}
+  - Key: pill_white
+    Texture: {fileID: 2800000, guid: 04f6ae722119ec146b698b4b161ea9ed, type: 3}
+  - Key: test_strip
+    Texture: {fileID: 2800000, guid: 6e9ed34304371c74ead50aeff3e68922, type: 3}
+  - Key: test_strip_negative_2lines
+    Texture: {fileID: 2800000, guid: ca2ca77e935d7b9428ad15584d720108, type: 3}
+  - Key: test_strip_positive_1line
+    Texture: {fileID: 2800000, guid: 7d45ad0bb59c29749b58450712a184ca, type: 3}
+  - Key: purple_asleep
+    Texture: {fileID: 2800000, guid: 948eda646fc885e41937479f16ac7666, type: 3}
+  - Key: purple_idle
+    Texture: {fileID: 2800000, guid: 50a72a4e3e14f064dbf37142759a6624, type: 3}
+  - Key: purple_panic
+    Texture: {fileID: 2800000, guid: ce146e9b58f42454599491877c2d00e8, type: 3}
+  - Key: purple_party
+    Texture: {fileID: 2800000, guid: f607795650658534ab732296bfb7fe6f, type: 3}
+  - Key: purple_saved_hop
+    Texture: {fileID: 2800000, guid: 429d8439005a54a4b9fc17796e4b29f0, type: 3}
+  - Key: purple_static
+    Texture: {fileID: 2800000, guid: fb088f350b1458546bb0124861cce162, type: 3}
+  - Key: purple_static_asleep
+    Texture: {fileID: 2800000, guid: ef1017382c60e264e9944dfaaf7dbb2e, type: 3}
+  - Key: purple_static_trouble
+    Texture: {fileID: 2800000, guid: 78c5572bf7bba2d46a09dc57747d9a0a, type: 3}
+  - Key: purple_trouble
+    Texture: {fileID: 2800000, guid: 237a0a1fea839e84eb82540076f4c477, type: 3}
+  - Key: red_asleep
+    Texture: {fileID: 2800000, guid: f5c10b3de1f3d3741a4b8aeb0c98c584, type: 3}
+  - Key: red_idle
+    Texture: {fileID: 2800000, guid: 3a0a8969bd4029e419beef4dd4ec85a7, type: 3}
+  - Key: red_panic
+    Texture: {fileID: 2800000, guid: b62a01cfc050fd045b22d1aa1d024743, type: 3}
+  - Key: red_party
+    Texture: {fileID: 2800000, guid: abd02b7cd0ac4b544978758b967d602d, type: 3}
+  - Key: red_saved_hop
+    Texture: {fileID: 2800000, guid: a28bf29b7b9ec6b4b8b3d93129ad2935, type: 3}
+  - Key: red_static
+    Texture: {fileID: 2800000, guid: eacb9e8c504d205448191b9acbb56556, type: 3}
+  - Key: red_static_asleep
+    Texture: {fileID: 2800000, guid: b23dbf49b6b8b5b44b8fc68ffedce830, type: 3}
+  - Key: red_static_trouble
+    Texture: {fileID: 2800000, guid: 765bf6763a245f746b0b88d8697542ff, type: 3}
+  - Key: red_trouble
+    Texture: {fileID: 2800000, guid: 598d75546d9689f4f9f50d65db054878, type: 3}

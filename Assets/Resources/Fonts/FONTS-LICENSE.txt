@@ -1,0 +1,15 @@
+Fonts used by the Monster Rescue UI
+
+TitanOne-Regular.ttf   Titan One by Rodrigo Fuenzalida
+Nunito-SemiBold.ttf    Nunito by Vernon Adams, Cyreal, Jacques Le Bailly
+Nunito-ExtraBold.ttf
+
+Source: Google Fonts, downloaded as Latin-subset .ttf files from Fontsource
+(https://fontsource.org, cdn.jsdelivr.net/fontsource) on 2026-12-05.
+
+Both fonts are licensed under the SIL Open Font License, Version 1.1
+(https://openfontlicense.org). They may be bundled with and used in this game,
+including in commercial builds, as long as the fonts themselves are not sold on their own.
+
+Note: the files are Latin subsets. Characters outside that set (for example
+the arrows left/right) are drawn as shapes by the game instead of as text.
